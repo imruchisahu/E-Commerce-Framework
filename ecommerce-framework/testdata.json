@@ -1,0 +1,33 @@
+
+{
+  "base_url": "https://www.demoblaze.com",
+  "browser": "chrome",
+  "users": [
+    {
+      "username": "ruchi123@gmail.com",
+      "password": "Ruchi123"
+    },
+    {
+      "username": "ruchi123@gmail.com",
+      "password": "Ruchi123" 
+    }
+  ],
+  "orders": [
+    {
+      "name": "Ruchi Sahu",
+      "country": "India",
+      "city": "Bangalore",
+      "card": "4111111111111111",
+      "month": "10",
+      "year": "2025"
+    },
+    {
+      "name": "Test User",
+      "country": "USA",
+      "city": "New York",
+      "card": "5555555555554444",
+      "month": "12",
+      "year": "2026"
+    }
+  ]
+}

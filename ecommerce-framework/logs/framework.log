@@ -1,0 +1,66 @@
+2025-10-19 20:33:02,276 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 20:33:02,782 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:33:03,410 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:33:04,563 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:33:05,022 - INFO - WDM - WebDriver version 120.0.6099.109 selected
+2025-10-19 20:33:05,027 - INFO - WDM - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.109/mac-x64/chromedriver-mac-x64.zip
+2025-10-19 20:33:05,028 - INFO - WDM - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.109/mac-x64/chromedriver-mac-x64.zip
+2025-10-19 20:33:05,533 - INFO - WDM - Driver downloading response is 200
+2025-10-19 20:33:07,785 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:33:08,105 - INFO - WDM - Driver has been saved in cache [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109]
+2025-10-19 20:36:00,475 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 20:36:00,678 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:36:00,830 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:36:00,977 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 20:43:35,596 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 20:43:35,851 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:43:36,349 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:43:36,603 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 20:46:14,872 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 20:46:15,125 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:46:15,795 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:46:16,131 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 20:52:09,444 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 20:52:09,758 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:52:10,538 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:52:10,938 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 20:55:02,067 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 20:55:02,432 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:55:03,834 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 20:55:05,071 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:04:39,890 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:04:40,124 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:04:40,343 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:04:40,617 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:05:50,708 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:05:50,966 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:05:51,172 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:05:51,364 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:07:34,393 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:07:34,635 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:07:34,843 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:07:34,995 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:08:36,839 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:08:37,040 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:08:37,189 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:08:37,331 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:10:02,304 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:10:02,616 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:10:02,866 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:10:03,004 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:12:12,316 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:12:12,643 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:12:12,804 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:12:12,985 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:13:17,007 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:13:17,308 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:13:17,471 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:13:18,608 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:25:18,498 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:25:18,758 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:25:18,942 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:25:19,081 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
+2025-10-19 21:25:23,425 - INFO - WDM - ====== WebDriver manager ======
+2025-10-19 21:25:23,634 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:25:23,780 - INFO - WDM - Get LATEST chromedriver version for google-chrome
+2025-10-19 21:25:23,916 - INFO - WDM - Driver [/Users/Shield/.wdm/drivers/chromedriver/mac64/120.0.6099.109/chromedriver-mac-x64/chromedriver] found in cache
